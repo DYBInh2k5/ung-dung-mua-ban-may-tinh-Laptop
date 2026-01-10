@@ -2,7 +2,7 @@
 <h3 align="center">Đồ Án Thực Tập - PTIT</h3>
 
 <p align="center">
-    <img src="./photo/steel-eagle.png" width="640" />
+    <img src=/>
 </p>
 
 <p align="center">
